@@ -1,0 +1,125 @@
+i18n_title: mosyle.listing.title
+js_link:
+    - module/mosyle/exclude_groups_js
+    - module/mosyle/js/mosyle
+# not_null_column: in_mosyle
+table:
+    -   column: machine.computer_name
+        i18n_header: listing.computername
+        formatter: clientDetail
+        tab_link: mosyle
+    # serial must stay immediately after computer_name — clientDetail uses col+1
+    -   column: reportdata.serial_number
+        i18n_header: serial
+    -   column: mosyle.device_name
+        i18n_header: mosyle.column.device_name
+    -   column: reportdata.long_username
+        i18n_header: mosyle.column.machine_user
+    -   column: mosyle.open_direct_device_link
+        i18n_header: mosyle.column.open_direct_device_link
+        formatter: mosyleURL
+    -   column: mosyle.sync_status
+        i18n_header: mosyle.column.sync_status
+        formatter: mosyleSyncStatus
+    -   column: mosyle.agent_status
+        i18n_header: mosyle.column.agent_status
+        formatter: mosyleAgentStatus
+    -   column: mosyle.asset_tag
+        i18n_header: mosyle.column.asset_tag
+    -   column: mosyle.in_mosyle
+        i18n_header: mosyle.column.in_mosyle
+        formatter: mosyleYesNo
+        filter: in_mosyle_filter
+    -   column: mosyle.mosyle_user
+        i18n_header: mosyle.column.mosyle_user
+    -   column: mosyle.useremail
+        i18n_header: mosyle.column.useremail
+    -   column: mosyle.date_lastlogin
+        i18n_header: mosyle.column.date_lastlogin
+        formatter: timestampToMoment
+    -   column: mosyle.device_groups
+        i18n_header: mosyle.column.device_groups
+        formatter: mosyleDeviceGroups
+        filter: device_groups_filter
+    -   column: mosyle.is_supervised
+        i18n_header: mosyle.column.is_supervised
+        formatter: mosyleYesNo
+    -   column: mosyle.EnrolledViaDEP
+        i18n_header: mosyle.column.EnrolledViaDEP
+        formatter: mosyleYesNo
+    -   column: mosyle.mosyle_enrollment_type
+        i18n_header: mosyle.column.mosyle_enrollment_type
+    -   column: mosyle.lostmode_status
+        i18n_header: mosyle.column.lostmode_status
+        formatter: mosyleLostmodeStatus
+    -   column: mosyle.is_muted
+        i18n_header: mosyle.column.is_muted
+        formatter: mosyleYesNoInverted
+    -   column: mosyle.is_deleted
+        i18n_header: mosyle.column.is_deleted
+        formatter: mosyleYesNoInverted
+    -   column: mosyle.IsActivationLockManageable
+        i18n_header: mosyle.column.Unlock
+        formatter: mosyleYesNo
+        filter: activation_lock_filter
+    -   column: mosyle.isActivationLockEnabled
+        i18n_header: mosyle.column.isActivationLockEnabled
+        formatter: mosyleYesNo
+        filter: activation_lock_enabled_filter
+    -   column: mosyle.needosupdate
+        i18n_header: mosyle.column.needosupdate
+        formatter: mosyleNeedOsUpdate
+        filter: needosupdate_filter
+    -   column: mosyle.AvailableOSUpdates
+        i18n_header: mosyle.column.OSUpdates
+        formatter: mosyleAvailableOSUpdates
+    -   column: mosyle.OSUpdateStatus
+        i18n_header: mosyle.column.OSUpdateStatus
+        formatter: mosyleOSUpdateStatus
+    -   column: mosyle.hasvpn
+        i18n_header: mosyle.column.hasvpn
+        formatter: mosyleYesNo
+    -   column: mosyle.vpn_status
+        i18n_header: mosyle.column.vpn_status
+        filter: vpn_status_filter
+    -   column: mosyle.DeviceAttestationStatus
+        i18n_header: mosyle.column.DeviceAttestationStatus
+        formatter: mosyleDeviceAttestationStatus
+    -   column: mosyle.AutoSetupAdminAccounts
+        i18n_header: mosyle.column.AutoSetupAdminAccounts
+    -   column: mosyle.device_is_invalid
+        i18n_header: mosyle.column.device_is_invalid
+        formatter: mosyleYesNoInverted
+    -   column: mosyle.school_name
+        i18n_header: mosyle.column.school_name
+    -   column: mosyle.mdm_agent_ver
+        i18n_header: mosyle.column.mdm_agent_ver
+    -   column: mosyle.mdm_agent_app_ver
+        i18n_header: mosyle.column.mdm_agent_app_ver
+    -   column: mosyle.security_app_ver
+        i18n_header: mosyle.column.security_app_ver
+    -   column: mosyle.av_app_ver
+        i18n_header: mosyle.column.av_app_ver
+    -   column: mosyle.location_enabled
+        i18n_header: mosyle.column.location_enabled
+        formatter: mosyleYesNoInverted
+    -   column: mosyle.user_approval_dismissed
+        i18n_header: mosyle.column.user_approval_dismissed
+        formatter: mosyleYesNoInverted
+    -   column: mosyle.last_beat
+        i18n_header: mosyle.column.last_beat
+        formatter: timestampToMoment
+        filter: last_beat_filter
+    -   column: mosyle.MacCommandsSuccessDate
+        i18n_header: mosyle.column.MacCommandsSuccessDate
+        formatter: timestampToMoment
+        filter: last_command_filter
+    -   column: mosyle.date_info
+        i18n_header: mosyle.column.date_info
+        formatter: timestampToMoment
+    -   column: mosyle.date_profiles_info
+        i18n_header: mosyle.column.date_profiles_info
+        formatter: timestampToMoment
+    -   column: mosyle.munkireport_checkin_timestamp
+        i18n_header: mosyle.column.munkireport_checkin_timestamp
+        formatter: timestampToMoment

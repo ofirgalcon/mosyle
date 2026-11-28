@@ -1,0 +1,16 @@
+type: button
+widget_id: mosyle-sync-status-widget
+api_url: /module/mosyle/get_sync_status
+i18n_title: mosyle.sync_status
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-sync
+i18n_tooltip: mosyle.tooltips.sync_status
+buttons:
+  - label: out_of_sync
+    i18n_label: mosyle.sync_status_values.out_of_sync
+    class: btn-danger
+    search_component: out_of_sync
+  - label: in_sync
+    i18n_label: mosyle.sync_status_values.in_sync
+    class: btn-success
+    search_component: in_sync

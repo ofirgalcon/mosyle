@@ -1,0 +1,10 @@
+type: scrollbox
+widget_id: mosyle-enrollment-type-widget
+api_url: /module/mosyle/get_scroll_widget/mosyle_enrollment_type
+i18n_title: mosyle.widget.enrollment_type
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-id-card
+i18n_tooltip: mosyle.tooltips.enrollment_type
+search_key: label
+badge: count
+i18n_empty_result: no_data

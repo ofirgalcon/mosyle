@@ -1,0 +1,18 @@
+i18n_title: mosyle.listing.title
+
+row1:
+    mosyle_in_mosyle: {  }
+    mosyle_sync_status: {  }
+    mosyle_needosupdate: {  }
+row2:
+    mosyle_last_beat: {  }
+    mosyle_last_command: {  }
+    mosyle_vpn_connected: {  }
+row3:
+    mosyle_activation_lock_enabled: {  }
+    mosyle_activation_lock: {  }
+    mosyle_enrollment_type: {  }
+row4:
+    mosyle_device_groups: {  }
+    mosyle_school_name: {  }
+    mosyle_mdm_agent_ver: {  }

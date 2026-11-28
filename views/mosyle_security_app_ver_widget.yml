@@ -1,0 +1,10 @@
+type: scrollbox
+widget_id: mosyle-security-app-ver-widget
+api_url: /module/mosyle/get_scroll_widget/security_app_ver
+i18n_title: mosyle.widget.security_app_ver
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-shield
+i18n_tooltip: mosyle.tooltips.security_app_ver
+search_key: label
+badge: count
+i18n_empty_result: no_data

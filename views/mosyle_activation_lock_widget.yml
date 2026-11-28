@@ -1,0 +1,16 @@
+type: button
+widget_id: mosyle-activation-lock-button-widget
+api_url: /module/mosyle/get_list/IsActivationLockManageable
+i18n_title: mosyle.widget.IsActivationLockManageable
+icon: fa-shield
+listing_link: /show/listing/mosyle/mosyle
+i18n_tooltip: mosyle.tooltips.activation_lock
+buttons:
+  - label: "0"
+    i18n_label: off
+    class: btn-danger
+    search_component: ActivationLockNotManageable
+  - label: "1"
+    i18n_label: on
+    class: btn-success
+    search_component: ActivationLockManageable

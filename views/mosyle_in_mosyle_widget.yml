@@ -1,0 +1,16 @@
+type: button
+widget_id: mosyle_in_mosyle-button-widget
+api_url: /module/mosyle/get_list/in_mosyle
+i18n_title: mosyle.widget.InMosyle
+icon: fa-check-circle
+listing_link: /show/listing/mosyle/mosyle
+i18n_tooltip: mosyle.tooltips.in_mosyle
+buttons:
+  - label: "0"
+    i18n_label: no
+    class: btn-danger
+    search_component: not_in_mosyle
+  - label: "1"
+    i18n_label: yes
+    class: btn-success
+    search_component: in_mosyle

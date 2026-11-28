@@ -1,0 +1,21 @@
+type: button
+widget_id: mosyle-vpn-connected-widget
+api_url: /module/mosyle/get_vpn_connected
+i18n_title: mosyle.widget.vpn_connected
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-globe
+i18n_tooltip: mosyle.tooltips.vpn_connected
+buttons:
+  - label: disconnected
+    i18n_label: mosyle.vpn_status_values.disconnected
+    class: btn-danger
+    search_component: vpn_disconnected
+  - label: connecting
+    i18n_label: mosyle.vpn_status_values.connecting
+    class: btn-warning
+    hide_when_zero: true
+    search_component: vpn_connecting
+  - label: connected
+    i18n_label: mosyle.vpn_status_values.connected
+    class: btn-success
+    search_component: vpn_connected

@@ -1,0 +1,25 @@
+type: button
+widget_id: mosyle-last-beat-widget
+api_url: /module/mosyle/get_last_beat
+i18n_title: mosyle.widget.last_beat
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-clock
+i18n_tooltip: mosyle.tooltips.last_beat
+buttons:
+  - label: over_1_month
+    i18n_label: mosyle.last_beat_values.over_1_month
+    class: btn-danger
+    search_component: over_1_month
+  - label: over_1_week
+    i18n_label: mosyle.last_beat_values.over_1_week
+    class: btn-warning
+    search_component: over_1_week
+  - label: this_week
+    i18n_label: mosyle.last_beat_values.this_week
+    class: btn-success
+    search_component: this_week
+  - label: unknown
+    i18n_label: mosyle.last_beat_values.unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: last_beat_unknown

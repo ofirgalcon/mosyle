@@ -1,0 +1,16 @@
+type: button
+widget_id: mosyle-activation-lock-enabled-widget
+api_url: /module/mosyle/get_activation_lock_enabled
+i18n_title: mosyle.widget.isActivationLockEnabled
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-lock
+i18n_tooltip: mosyle.tooltips.activation_lock_enabled
+buttons:
+  - label: "0"
+    i18n_label: off
+    class: btn-danger
+    search_component: ActivationLockDisabled
+  - label: "1"
+    i18n_label: on
+    class: btn-success
+    search_component: ActivationLockEnabled

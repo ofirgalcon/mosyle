@@ -1,0 +1,25 @@
+type: button
+widget_id: mosyle-last-command-widget
+api_url: /module/mosyle/get_last_command
+i18n_title: mosyle.widget.last_command
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-terminal
+i18n_tooltip: mosyle.tooltips.last_command
+buttons:
+  - label: over_1_month
+    i18n_label: mosyle.last_beat_values.over_1_month
+    class: btn-danger
+    search_component: cmd_over_1_month
+  - label: over_1_week
+    i18n_label: mosyle.last_beat_values.over_1_week
+    class: btn-warning
+    search_component: cmd_over_1_week
+  - label: this_week
+    i18n_label: mosyle.last_beat_values.this_week
+    class: btn-success
+    search_component: cmd_this_week
+  - label: unknown
+    i18n_label: mosyle.last_beat_values.unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: last_command_unknown

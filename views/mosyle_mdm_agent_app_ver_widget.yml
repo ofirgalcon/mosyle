@@ -1,0 +1,10 @@
+type: scrollbox
+widget_id: mosyle-mdm-agent-app-ver-widget
+api_url: /module/mosyle/get_scroll_widget/mdm_agent_app_ver
+i18n_title: mosyle.widget.mdm_agent_app_ver
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-mobile
+i18n_tooltip: mosyle.tooltips.mdm_agent_app_ver
+search_key: label
+badge: count
+i18n_empty_result: no_data

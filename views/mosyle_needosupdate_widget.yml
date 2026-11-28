@@ -1,0 +1,16 @@
+type: button
+widget_id: mosyle-needosupdate-widget
+api_url: /module/mosyle/get_needosupdate
+i18n_title: mosyle.widget.needosupdate
+listing_link: /show/listing/mosyle/mosyle
+icon: fa-arrow-circle-up
+i18n_tooltip: mosyle.tooltips.needosupdate
+buttons:
+  - label: needs_update
+    i18n_label: mosyle.needosupdate_values.needs_update
+    class: btn-warning
+    search_component: needs_os_update
+  - label: current
+    i18n_label: mosyle.needosupdate_values.current
+    class: btn-success
+    search_component: os_update_current
