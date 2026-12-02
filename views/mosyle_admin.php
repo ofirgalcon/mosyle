@@ -587,7 +587,8 @@ function updateMosyleFetchProgress(orgIndex, orgCount, page, pages, devices, tot
     $('#Progress-Bar-Percent').text(label);
 }
 
-function continueMosyleFetchAfterOrgFailure(orgs, index, msg) {
+function continueMosyleFetchAfterOrgFailure(orgs, index, msg, opts) {
+    opts = opts || {};
     appendMosyleMatchError(msg, orgs[index] || '');
     var org = orgs[index] || '';
     clearMosyleOrgFetchState(org);
@@ -597,7 +598,8 @@ function continueMosyleFetchAfterOrgFailure(orgs, index, msg) {
             fetch_mosyle_orgs(orgs, index + 1, 1);
         }, 0);
     };
-    if (!org) {
+    // Another tab/session owns this org fetch — do not abort their lock/pages/bearer.
+    if (!org || opts.skipAbort) {
         goNext();
         return;
     }
@@ -745,6 +747,11 @@ function fetch_mosyle_orgs(orgs, index, page, attempt) {
         timeout: 120000,
         success: function (result) {
             if (!result || result.status !== 'success') {
+                if (result && result.already_in_progress) {
+                    var busyMsg = result.message || 'Admin fetch already in progress';
+                    continueMosyleFetchAfterOrgFailure(orgs, index, busyMsg, { skipAbort: true });
+                    return;
+                }
                 if (result && result.retryable && attempt < 5) {
                     setMosyleOrgFetchActivity(org, result.rate_limited ? 'rate_limited' : 'listing_devices');
                     var delay = result.rate_limited ? 5000 : 2000;
