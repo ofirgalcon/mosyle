@@ -10,7 +10,13 @@
     </a>
 </div>
 <h2 class="mosyle-tab-header">
-    <?= module_icon_html('mr-mosyle-icon', '/local/mosyle_logo_sq.svg') ?>
+    <?php
+$mosyle_mask = '/local/mosyle_logo_sq.svg';
+$mosyle_svg = (defined('PUBLIC_ROOT') ? PUBLIC_ROOT : '') . ltrim($mosyle_mask, '/');
+if (function_exists('module_icon_html') && $mosyle_svg !== '' && is_readable($mosyle_svg)) {
+    echo module_icon_html('mr-mosyle-icon', $mosyle_mask) . ' ';
+}
+?>
     <span data-i18n="mosyle.title"></span>
     <a id="mosyle-recheck" data-toggle="tooltip" data-placement="bottom" data-i18n="[title]mosyle.tab.client_update_warning;mosyle.tab.client_update" title="Calls Mosyle for this Mac only. Wait 60 seconds between live pulls." class="btn btn-default btn-xs" href="#"></a>
     <span id="mosyle_view_in"></span>
